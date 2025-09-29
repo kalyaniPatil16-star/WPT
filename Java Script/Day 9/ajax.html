@@ -1,0 +1,41 @@
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h3>Data Will be displayed here</h3>
+    <p id="p1"> ... </p>
+    <p id ="a"> ...</p>
+    <button onclick="load()">show</button>
+    <table border="2" id="table">
+        <tr>
+            <td>id</td><td>title</td>
+        </tr>
+    </table>
+</body>
+<script>
+    function load(){
+        let req = new XMLHttpRequest();
+        req.open("GET", "https://jsonplaceholder.typicode.com/posts/");
+        req.send();
+        req.onload = function(){
+            console.log(this);
+            if(this.status == 200){
+                let posts = JSON.parse(this.responseText);
+                let table = document.getElementById("table");
+
+                posts.forEach(post => {
+                    let row = table.insertRow(-1);
+                    let idCell = row.insertCell(0);
+                    let titleCell = row.insertCell(1);
+
+                    idCell.innerHTML = post.id;
+                    titleCell.innerHTML = post.title;
+                });
+            } else {
+                document.getElementById("p1").innerHTML = "Error loading data.";
+            }
+        }
+    }
+</script>
+</html>

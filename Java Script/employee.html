@@ -1,0 +1,40 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <div>
+    <h1>Employee details:</h1>
+    <label>First Name</label>
+    <input type="text" name="fName" id="fName"><br>
+    <label>last Name</label>
+    <input type="text" name="lName" id="lname"><br>
+     <label>Email</label>
+    <input type="email" name="email" id="email" ><br>
+
+    <button type="submit" onclick="validate()" >submit</button>
+    </div>
+    <table id="t1">
+        <tr>
+            <th>first name</th>
+               <th>last name</th>
+               <th>email</th>
+        </tr>
+    </table>
+    <script>
+    function validate(){
+              let fname= document.getElementById("fName").value;
+               if(fName.trim==""){
+               }
+               let table=document.getElementById("t1");
+               let newrow=table.insertRow(table.rows.length);
+               newrow.insertCell(0).innerHTML=fname
+
+    }
+    </script>
+    
+</body>
+</html>

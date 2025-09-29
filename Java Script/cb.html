@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <label>Number1</label>
+    <input type="number" name="number1" id="n1">
+    <label>Number2</label>
+    <input type="number" name="number2" id="n2">
+    <button type="button" onclick="myCalculator(n1,n2)">submit</button>
+    <p id="p1">Fun</p>
+<script>
+    let num1= document.getElementById("n1").value;
+    let num2= document.getElementById("n2").value;
+function myCalculator(num1, num2)
+ {
+  let sum = num1 + num2;
+document.getElementById("p1").innerHTML = sum;
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<html>
+
+<head>
+    <title>CSS Class Manipulation</title>
+    <style>
+
+        
+        .highlight {
+            color: brown;
+        }
+        .large-text {
+            font-size: 1.5em;
+        }
+    </style>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+</head>
+<body>
+
+    <h1 class="txt">jQuery Class Methods Example</h1>
+
+   
+
+    <button id="addBtn">Add 'highlight'</button>
+    <button id="removeBtn">Remove 'highlight'</button>
+    <button id="toggleBtn">Toggle 'large-text'</button>
+    <button id="allClassesBtn">Toggle 'highlight' & 'large text</button>
+
+    <script>
+        
+        $(document).ready(function(){
+            const txt = $('.txt');
+
+            
+            $('#addBtn').click(function() {
+                txt.addClass('highlight');
+            });
+
+            $('#removeBtn').click(function() {
+                txt.removeClass('highlight');
+            });
+
+             
+            $('#toggleBtn').click(function() {
+                txt.toggleClass('large-text');
+            });
+
+            $('#allClassesBtn').click(function() {
+                txt.toggleClass('highlight large-text');
+            });
+        });
+    </script>
+
+</body>
+</html>

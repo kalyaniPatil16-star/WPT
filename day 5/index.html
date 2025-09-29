@@ -1,0 +1,32 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .error{
+            visibility:visible;
+        }
+    </style>
+</head>
+<body>
+    <form name="form1">
+    <h1>name</h1>
+    <input tye="text" name="name" id="name">
+    <p class="error"> plz Enter name</p>
+    <h1>age</h1>
+    <input type="number" name="age" id="age">
+    <p class="error">plz Enter age</p>
+    <input type="submit"> 
+    </form>
+    <script>
+     function validate(){
+        var n =document.forms["form1"]["name"].value;
+        var a= document.forms["form1"]["age"].value;
+        console.log(n);
+        console.log(a);
+     }
+    </script>
+    
+</body>
+</html>

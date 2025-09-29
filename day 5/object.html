@@ -1,0 +1,37 @@
+<html>
+
+<head>
+   
+</head>
+
+<body>
+
+    <p id="p1">Dataaaaa </p>
+
+    <form>
+
+        Enter a Name : <input type="text" name="name" id="name"/>
+
+    </form>
+
+    
+  
+<button type="button" onclick="showData()">Count!</button>
+
+     
+<script>
+
+    const abc = {
+
+        eName : "a",
+        salary : 1234
+    };
+
+    function showData(){
+        abc.eName = document.getElementById("name").value;
+        document.getElementById("p1").innerHTML =  abc.eName + " , " + abc.salary;
+    }
+    </script>
+
+</body>
+</html>

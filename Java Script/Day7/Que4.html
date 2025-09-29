@@ -1,0 +1,36 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+        <label>First name</label>
+        <input type="text" name="fname" id="fname">
+         <label>last name</label>
+        <input type="text" name="lname" id="lname">
+        <label>Age</label>
+        <input type="number" name="age" id="age">
+        <button type="submit" onclick="cov()">submit</button>
+        <p id="p1">hd</p>
+
+    <script>
+        function cov(){
+            const Firstn=document.getElementById("fname").value
+            const lastn=document.getElementById("lname").value
+            const age1=document.getElementById("age").value
+
+            const firstName=Firstn.substring(0,2).toLowerCase()
+            const lastname=lastn.slice(-2).toLowerCase();
+
+            const result=firstName+lastname+age1
+
+            document.getElementById('p1').textContent  = result;
+
+
+        }
+    </script>
+    
+</body>
+</html>

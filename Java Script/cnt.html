@@ -1,0 +1,22 @@
+<html lang="en">
+<head>
+</head>
+<body>
+
+    <p id="p">Data</p>
+    <button onclick="count()">count</button>
+    <script>
+    function counter(){
+        let cnt=0;
+        return function(){
+            return cnt+=1;
+        };
+    }
+    let add=counter();
+
+    function count(){
+        document.getElementById("p").innerHTML=add();
+    }
+    </script>
+</body>
+</html>

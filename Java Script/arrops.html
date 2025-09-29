@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <title>Document</title>
+
+</head>
+<body>
+    <p id="p"> array will be seen here </p>
+    <input type="text" id="ar" name="array">
+    <button type="button" onclick="start()"> start </button>
+    <button type="button" onclick="end()"> end </button>
+    <button type="button" onclick="end()"> add </button>
+
+
+    <script>
+        const arr =[]
+        function start(){
+            let s = document.getElementById("ar").value;
+              arr.unshift(s) 
+              console.log(arr) 
+              show(); 
+        }
+
+        function end(){
+            let s = document.getElementById("ar").value;
+              arr.push(s) 
+              console.log(arr) 
+              show();   
+        }
+        function show(){
+            document.getElementById("p").innerHTML = arr;
+        }
+    </script>
+    
+</body>
+</html>

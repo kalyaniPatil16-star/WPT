@@ -1,0 +1,26 @@
+<html lang="en">
+<head>
+    <title>Document</title>
+   
+</head>
+<body>
+    <h3>Data Will be displayed here</h3>
+    <p id="p1"> ... </p>
+    <button onclick="load()">show</button>
+</body>
+<script>
+    function load(){
+        let req = new XMLHttpRequest();
+       req.open("GET","data.txt")
+        req.send();
+        req.onload = function(){
+       console.log(this);
+       if(this.status == 200){
+        let dataJ =this.responseText;
+        document.getElementById("p1").innerHTML = dataJ;
+       }
+        }
+    }
+
+</script>
+</html>

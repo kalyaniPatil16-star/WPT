@@ -1,0 +1,27 @@
+<html lang="en">
+<head>
+    
+    <title>Table</title>
+    <script>
+        function table(){
+            let n =document.getElementById("num").value;
+            let output = "<table border =2>"
+            for(var i=1 ;i <=10 ;i++){
+                let str = `<tr><td> ${n} * ${i} = ${n*i} </td></tr>`
+                   output= output.concat(str)
+
+            }
+            output = output.concat("</table>")
+            document.getElementById("di").innerHTML =output
+
+        }
+    </script>
+</head>
+<body>
+    <div id="di" >
+        </div>
+    <label> Enter Number</label><br>
+    <input type="text" id="num">
+    <button onclick="table()"> table</button>
+</body>
+</html>
